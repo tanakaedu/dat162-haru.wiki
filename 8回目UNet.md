@@ -63,3 +63,14 @@ if (!isLocalPlayer)
   - スクリプトのStartで、RigidbodyをGetComponentする
   - 移動には、translateではなく、 rigidbody の velocity を使う
   - NetworkTransformの Tranform Sync Mode を、 Sync Rigidbody 3Dに変更(Character Controllerを使っている場合はそちら)
+
+
+# LocalDiscovery
+LAN内で、お互いを探す。
+
+- NetworkManagerHUDは不要
+- 空のゲームオブジェクトを作成
+- NetworkDiscoveryコンポーネントを追加
+- Key欄を、アプリケーションが特定できるように独自の値に変更する
+- HUDを使わない場合は、サーバーは  StartAsServer() でサーバーモードとして起動させる
+- HUDを使わない場合は、クライアントは、  StartAsClient() で開始する
