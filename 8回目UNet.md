@@ -70,7 +70,8 @@ LAN内で、お互いを探す。
 
 - NetworkManagerHUDは不要
 - 空のゲームオブジェクトを作成
-- NetworkDiscoveryコンポーネントを追加
+- NetworkManagerとNetworkDiscoveryコンポーネントを追加
 - Key欄を、アプリケーションが特定できるように独自の値に変更する
-- HUDを使わない場合は、サーバーは  StartAsServer() でサーバーモードとして起動させる
-- HUDを使わない場合は、クライアントは、  StartAsClient() で開始する
+- 以降、 http://am1tanaka.hatenablog.com/entry/2015/10/09/005346 を参照
+  - HUDを使わない場合は、サーバーは  StartAsServer() でサーバーモードとして起動させる
+  - HUDを使わない場合は、クライアントは、  StartAsClient() で開始する
