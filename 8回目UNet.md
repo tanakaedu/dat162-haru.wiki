@@ -39,4 +39,12 @@ if (!isLocalPlayer)
 - 敵を出現させる場所 EnemySpawner を作成する。これはサーバーのみにあればよい
   - NetworkIdentityを追加して、 Server Only にチェック。これで、クライアントに送信されなくなる
   - OnStartServer 関数に処理を書くと、サーバーが開始したときに実行したい処理がかける
+  - 敵をInstantiateして、座標と向きを設定したら、NetworkServer.Spawn()する
+- 敵を作成
+
+## 初期座標の設定
+- StartPosition用のゲームオブジェクトを作成して、StartPositionコンポーネントを追加
+- NetworkManagerの Spawn Info で、 “Player Spawn Method” を “Round Robin” に変更
+- 開始時の座標が、StartPositionのオブジェクト位置にプレイヤーごとに変更されて表示
+- リスタート時は0,0,0のままなので、別途、コーディングが必要
 
