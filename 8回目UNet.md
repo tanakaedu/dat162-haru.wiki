@@ -75,3 +75,16 @@ LAN内で、お互いを探す。
 - 以降、 http://am1tanaka.hatenablog.com/entry/2015/10/09/005346 を参照
   - HUDを使わない場合は、サーバーは  StartAsServer() でサーバーモードとして起動させる
   - HUDを使わない場合は、クライアントは、  StartAsClient() で開始する
+
+## 注意
+- ファイアーウォールにUDP通信がブロックされると接続が成立しなくなる
+- NetDriveにサーバーのIPアドレスを書いたテキストファイルを置いて、起動時にそれを読み込むコードを書くなどで対応可能
+```
+	public string serverPath = "\\\\path\\roomserver.txt";
+	// Use this for initialization
+	void Start () {
+		string ip = File.ReadAllText (serverPath);
+		GetComponent<NetworkManager> ().networkAddress = ip;
+	}
+	
+```
