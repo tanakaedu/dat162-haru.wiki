@@ -58,5 +58,8 @@ if (!isLocalPlayer)
 
 ## 解決策2
 - 動きをRigidbodyに変更して、送信をRigidbodyに変更する
-
-
+  - PlayerPrefabにRigidbodyを追加
+  - Use Gravityをはずす
+  - スクリプトのStartで、RigidbodyをGetComponentする
+  - 移動には、translateではなく、 rigidbody の velocity を使う
+  - NetworkTransformの Tranform Sync Mode を、 Sync Rigidbody 3Dに変更(Character Controllerを使っている場合はそちら)
