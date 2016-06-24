@@ -12,9 +12,21 @@ Unityのマルチプレイヤー機能(UNET)を使って、簡単なマルチプ
 - [Services]パネルが開くので、[Select organization]をクリックして、自分のアカウントを選択する
 - [Create]を押す
 - 右上の[Go to Dashboard]を押すとブラウザが開いて、規約が表示されるので、画面下の[OK]を押す
+  - 利用規約などです。2016/6/24現在、開発時は20CCU(Concurrent Users=同時ユーザー数)まで無料で利用できます
+- [Max players per room ]欄に20を入力して[Save]
 
 
 # NetworkManagerの作成
-- http://docs.unity3d.com/ja/current/Manual/UNetSetup.html を参照して、[NetworkManager の設定]欄を一通り実装する
+- http://docs.unity3d.com/ja/current/Manual/UNetSetup.html を参照して、[NetworkManager の設定]から[プレイヤープレハブの登録]までを一通り実装する
+- 実行を開始して、[Enable Match Maker(M)]をクリック > [Create Internet Match]を押す。プレイヤー代わりのキューブが表示されれば成功
+
+# プレイヤーの操作を実装
+- 公式マニュアルの「プレイヤーを動かす（シングルプレイヤー）」を参照してプレイヤーを実装するが、以下を変更する
+  - PlayerCubeに、[Add Component]>[Physics]>[Rigidbody]でリジッドボディを追加する
+  - Rigidbodyの[Use Gravity]をはずす
+  - スクリプトの中身を以下に変更
+```
+```
+
 
 
