@@ -87,6 +87,7 @@ public class PlayerMove : NetworkBehaviour {
 	}
 }
 ```
+- できたら、[File]>[Build And Run]でリビルドして、改めて異なるPCからテストを実施
 
 
 
