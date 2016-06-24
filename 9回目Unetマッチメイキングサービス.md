@@ -26,6 +26,26 @@ Unityのマルチプレイヤー機能(UNET)を使って、簡単なマルチプ
   - Rigidbodyの[Use Gravity]をはずす
   - スクリプトの中身を以下に変更
 ```
+using UnityEngine;
+using System.Collections;
+
+public class PlayerMove : MonoBehaviour {
+	public float SPEED = 6f;
+	private Rigidbody rig = null;
+
+	// Use this for initialization
+	void Start () {
+		rig = GetComponent<Rigidbody> ();
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		Vector3 move = Vector3.zero;
+		move.x = Input.GetAxis ("Horizontal");
+		move.z = Input.GetAxis ("Vertical");
+		rig.velocity = move * SPEED;
+	}
+}
 ```
 
 
