@@ -48,5 +48,17 @@ public class PlayerMove : MonoBehaviour {
 }
 ```
 
+# 違うPC間でテスト
+- 公式マニュアルの「クライアント上でプレイヤーの動きをテストする」を参照して、ビルドする
+- ビルドしたexeファイルと、「ファイル名_Data」フォルダーをほかのPCにコピー
+- 作業していたPCではUnityで開始して、[Enable Match Maker]>[Create Internet Match]を選択してマッチメーカーでゲーム開始
+- コピー先のPCで、実行ファイルを起動して、[Enable Match Maker]>[Find Internet Match]>[Join Match:default]を押す
+- しばらく待つと、接続が完了して、双方のPCにプレイヤーが表示される
+
+この段階では操作をネットワーク対応させていないので、どちらのプレイヤーも同じ動きをして、ほかのPCには影響しない。
+
+
+
+
 
 
