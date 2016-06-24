@@ -11,6 +11,8 @@ Unityのマルチプレイヤー機能(UNET)を使って、簡単なマルチプ
 - プロジェクトが起動したら、右上の方にあるクラウドアイコン(雲のマーク)をクリック
 - [Services]パネルが開くので、[Select organization]をクリックして、自分のアカウントを選択する
 - [Create]を押す
+- 右上の[Go to Dashboard]を押すとブラウザが開いて、規約が表示されるので、画面下の[OK]を押す
+
 
 # NetworkManagerの作成
 - http://docs.unity3d.com/ja/current/Manual/UNetSetup.html を参照して、[NetworkManager の設定]欄を一通り実装する
