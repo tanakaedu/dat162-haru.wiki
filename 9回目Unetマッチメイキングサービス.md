@@ -59,7 +59,34 @@ public class PlayerMove : MonoBehaviour {
 
 # プレイヤーの動きをネットワーク対応
 - 公式マニュアルの「プレイヤーの動きをネットワーク化する」にしたがってネットワーク対応させる
-  - 移動ルーチンが指し換わっているので注意。Update()内の最初のifを追加すればよい
+  - 移動ルーチンが指し換わっているので注意。PlayerMoveスクリプトは以下のとおり
+```
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Networking;
+
+public class PlayerMove : NetworkBehaviour {
+	public float SPEED = 6f;
+	private Rigidbody rig = null;
+
+	// Use this for initialization
+	void Start () {
+		rig = GetComponent<Rigidbody> ();
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		if (!isLocalPlayer) {
+			return;
+		}
+
+		Vector3 move = Vector3.zero;
+		move.x = Input.GetAxis ("Horizontal");
+		move.z = Input.GetAxis ("Vertical");
+		rig.velocity = move * SPEED;
+	}
+}
+```
 
 
 
